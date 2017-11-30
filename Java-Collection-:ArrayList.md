@@ -1,6 +1,7 @@
 # Java Collection :ArrayList
 
 ## Points to know about ArrayList
+* Uses 0 based index to store and retrieve elements.
 * Can contain multiple duplicate elements.
 * Maintains insertion order.
 * Class is non synchronized.
