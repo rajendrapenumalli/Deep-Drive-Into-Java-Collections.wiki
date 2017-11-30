@@ -15,12 +15,12 @@
 2. we can use # to comment property entry
 
 ### Sample Code Snippet to Create Property Object and writing it to a file
-`import java.util.*;  `
-`import java.io.*`
-    `Properties p=new Properties();  `
-    `p.setProperty("name","Rajendtra");  `
-    `p.setProperty("email","rajendra@gmail.com");  `
-    `p.store(new FileWriter("info.properties"),"Javatpoint Properties Example"); ` 
+* `import java.util.*;  `
+* `import java.io.*`
+*     `Properties p=new Properties();  `
+*     `p.setProperty("name","Rajendtra");  `
+*     `p.setProperty("email","rajendra@gmail.com");  `
+*     `p.store(new FileWriter("info.properties"),"Javatpoint Properties Example"); ` 
 
 ### Sample Code Snippet to load a properties file
 1. Create Sample properties file with following Content: testDataConfig.properties
