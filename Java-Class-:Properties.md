@@ -18,8 +18,8 @@
 `import java.util.*;  `
 `import java.io.*`
     `Properties p=new Properties();  `
-    `p.setProperty("name","Sonoo Jaiswal");  `
-    `p.setProperty("email","sonoojaiswal@javatpoint.com");  `
+    `p.setProperty("name","Rajendtra");  `
+    `p.setProperty("email","rajendra@gmail.com");  `
     `p.store(new FileWriter("info.properties"),"Javatpoint Properties Example"); ` 
 
 ### Sample Code Snippet to load a properties file
