@@ -10,4 +10,4 @@
 
 ## Creating ArrayList
 * `1. ArrayList al=new ArrayList();//Non-generic arraylist`
-* `2. ArrayList<String> al=new ArrayList<String>();//Generic and Type Safe arrayli`st
+* `2. ArrayList<String> al=new ArrayList<String>();//Generic and Type Safe arraylist
